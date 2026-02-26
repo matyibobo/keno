@@ -13,9 +13,6 @@ using System.Windows.Shapes;
 
 namespace KENO
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
     public partial class MainWindow : Window
     {
         public MainWindow()
@@ -25,9 +22,6 @@ namespace KENO
             {
                 ComboBoxItem item = new ComboBoxItem();
                 item.Content = i.ToString();
-                //item.Grid.Row = (i - 1) / 10; // Sor index
-                //item.Grid.Column = (i - 1) % 10; // Oszlop index
-                item.Background = Brushes.LightGreen;
                 Grid.SetRow(item, (i - 1) / 8);
                 Grid.SetColumn(item, (i - 1) % 8);
                 grdSzamok.Children.Add(item);
@@ -123,4 +117,5 @@ namespace KENO
                 return 0;
         }
     }
+
 }
