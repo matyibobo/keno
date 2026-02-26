@@ -1,0 +1,63 @@
+﻿<Window x:Class="KENO.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KENO"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="5*"/>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="8*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="8*"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.ColumnSpan="2" Grid.Row="0" VerticalAlignment="Bottom">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+            <Button Grid.Column="0" HorizontalContentAlignment="Center" Margin="5 0 0 5" x:Name="btnBetoltes" Content="Szelvény betöltése" Click="Button_Click"/>
+            <Button Grid.Column="1" HorizontalContentAlignment="Center" Margin="5 0 0 5" x:Name="btnSorsolas" Content="Napi sorsolás" Click="Button_Click_1"/>
+        </Grid>
+        <ListBox Grid.Row="1" Grid.Column="0" Margin="0 0 5 0" x:Name="lbSzelvenyek" Background="Beige" SelectionChanged="lbSzelvenyek_SelectionChanged"/>
+        <ListBox Grid.Row="1" Grid.Column="1" x:Name="lbSorsolas" Background="Beige"/>
+        <StackPanel Grid.Row="2" Grid.Column="0" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Label  x:Name="lblSzorzo" Content="Szorzó:"/>
+            <Label  x:Name="lblSzorzoSzam" Content="0"/>
+        </StackPanel>
+        <Grid x:Name="grdSzamok" Grid.RowSpan="2" Grid.Column="2" Background="LightGreen" Margin="10 17 5 0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+                <RowDefinition Height="1*"/>
+            </Grid.RowDefinitions>
+        </Grid>
+        <StackPanel Grid.Row="2" Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Label x:Name="lblNyeremeny" Content="Nyeremény:"/>
+            <Label x:Name="lblNyeremenySzam" Content="0" Foreground="Red" FontWeight="Black"/>
+        </StackPanel>
+    </Grid>
+</Window>

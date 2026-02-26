@@ -1,0 +1,14 @@
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\bin\Debug\net8.0\KENOconsole.exe
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\bin\Debug\net8.0\KENOconsole.deps.json
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\bin\Debug\net8.0\KENOconsole.runtimeconfig.json
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\bin\Debug\net8.0\KENOconsole.dll
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\bin\Debug\net8.0\KENOconsole.pdb
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.AssemblyInfoInputs.cache
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.AssemblyInfo.cs
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.csproj.CoreCompileInputs.cache
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.dll
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\refint\KENOconsole.dll
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.pdb
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\KENOconsole.genruntimeconfig.cache
+C:\Users\meszar.mate\source\repos\KENOconsole\KENOconsole\obj\Debug\net8.0\ref\KENOconsole.dll
